@@ -1,0 +1,11 @@
+# Quarto 生成的网站文件（可选：如果用 GitHub Pages 部署则需要包含 _site）
+# _site/
+
+# Quarto 缓存和临时文件
+.quarto/
+*_cache/
+*_files/
+
+# 系统文件
+.DS_Store
+Thumbs.db

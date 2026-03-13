@@ -1,0 +1,30 @@
+---
+title: "About me"
+format: html
+execute:
+  echo: false  # 核心：execute是对象，echo为false表示不显示代码执行结果
+css: styles.css
+---
+
+<!-- 导航栏 -->
+<nav class="nav-bar">
+  <a href="index.qmd" class="nav-link">Home</a>
+  <a href="about.qmd" class="nav-link">About me</a>
+</nav>
+
+<!-- 关于我详情 -->
+<div class="about-card">
+  <h2>个人信息</h2>
+  <ul class="info-list">
+    <li>身份：植物营养学学生</li>
+    <li>兴趣：编程、阅读、睡觉</li>
+    <li>技能：Python、Quarto、Git</li>
+    <li>研究方向：土壤污染修复方向</li>
+  </ul>
+
+  <h2>联系方式</h2>
+  <div class="contact">
+    <p>邮箱：<span class="masked-email">768735595@qq.com</span></p>
+    <p>GitHub：<a href="https://github.com/Doloressss770" target="_blank">github.com/Doloressss770</a></p>
+  </div>
+</div>

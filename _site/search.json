@@ -1,0 +1,58 @@
+[
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "陈希的个人网站",
+    "section": "",
+    "text": "Home About me\n\n\n\n\n你好，我是陈希 👋\n\n\n欢迎来到我的个人网站！我是植物营养学专业学生，热爱编程、阅读与技术实践。\n\n\n近期目标：完成Quarto个人网站搭建并部署到GitHub，深耕土壤污染修复与数据分析交叉领域。"
+  },
+  {
+    "objectID": "index.html#关于我",
+    "href": "index.html#关于我",
+    "title": "陈希的个人网站",
+    "section": "",
+    "text": "身份：植物营养学学生\n兴趣：编程、阅读、睡觉\n技能：Python、Quarto、Git"
+  },
+  {
+    "objectID": "index.html#近期目标",
+    "href": "index.html#近期目标",
+    "title": "陈希的个人网站",
+    "section": "",
+    "text": "完成Quarto个人网站搭建并部署到GitHub\n学习XX技术（比如数据分析/前端开发）\n积累XX领域的实践经验"
+  },
+  {
+    "objectID": "index.html#联系方式",
+    "href": "index.html#联系方式",
+    "title": "陈希的个人网站",
+    "section": "",
+    "text": "邮箱：768735595@qq..com\n\n\n\n学号：2025303110109\n专业：植物营养学\n兴趣：数据分析、机器学习 ## 技能\nR 语言\nPython\nQuarto This is a Quarto website.\n\nTo learn more about Quarto websites visit https://quarto.org/docs/websites."
+  },
+  {
+    "objectID": "about.html",
+    "href": "about.html",
+    "title": "About me",
+    "section": "",
+    "text": "我是一名来自华中农业大学的学生。\n\n\n\n\n\nPython（数据分析/爬虫/后端）\nHTML/CSS（基础网页制作）\nGit/GitHub（版本控制与部署）\n\n\n\n\n\n文档写作与可视化\n数据分析与报告制作\n\n\n\n\n\n\n\n\n技术栈：Quarto、Git、GitHub Pages\n描述：搭建个人展示网站，实现个人信息展示与在线访问\n链接：https://Doloressss770.github.io\n\n\n\n\n\n\n\n\nAbout this site"
+  },
+  {
+    "objectID": "about.html#技能清单",
+    "href": "about.html#技能清单",
+    "title": "About me",
+    "section": "",
+    "text": "Python（数据分析/爬虫/后端）\nHTML/CSS（基础网页制作）\nGit/GitHub（版本控制与部署）\n\n\n\n\n\n文档写作与可视化\n数据分析与报告制作"
+  },
+  {
+    "objectID": "about.html#项目经历",
+    "href": "about.html#项目经历",
+    "title": "About me",
+    "section": "",
+    "text": "技术栈：Quarto、Git、GitHub Pages\n描述：搭建个人展示网站，实现个人信息展示与在线访问\n链接：https://Doloressss770.github.io"
+  },
+  {
+    "objectID": "about.html#个人爱好",
+    "href": "about.html#个人爱好",
+    "title": "About me",
+    "section": "",
+    "text": "About this site"
+  }
+]

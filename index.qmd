@@ -1,0 +1,20 @@
+---
+title: "陈希的个人网站"
+format: html
+execute:
+  echo: false
+css: styles.css  # 关联外部样式文件
+---
+
+<!-- 导航栏 -->
+<nav class="nav-bar">
+  <a href="index.qmd" class="nav-link">Home</a>
+  <a href="about.qmd" class="nav-link">About me</a>
+</nav>
+
+<!-- 首页核心内容 -->
+<div class="home-card">
+  <h1>你好，我是陈希 👋</h1>
+  <p class="intro">欢迎来到我的个人网站！我是植物营养学专业学生，热爱编程、阅读与技术实践。</p>
+  <p class="goal">近期目标：完成Quarto个人网站搭建并部署到GitHub，深耕土壤污染修复与数据分析交叉领域。</p>
+</div>
